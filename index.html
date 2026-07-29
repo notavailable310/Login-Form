@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Glassmorphism Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Decorative Elements -->
+    <div class="circle"></div>
+    <div class="circle2"></div>
+
+    <main class="container">
+        <form class="login-card" id="loginForm">
+            <img src="/ChatGPT Image Oct 28, 2025, 11_40_20 PM.png" alt="">
+
+            <h1 class="h1">Login</h1>
+
+            <div class="input-group">
+                <input type="email" id="email" name="email" required autocomplete="off" placeholder="Email Address">
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" name="password" required placeholder="Password">
+            </div>
+
+            <div class="form-options">
+                <label class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <span>Remember me</span>
+                </label>
+            </div>
+
+            <button class="btn" type="submit">Login</button>
+        </form>
+
+        <!-- Dynamic Theme Selector -->
+        <div class="color-selector">
+            <div class="color-option active" data-index="0" style="background-color: #FAD97F;"></div>
+            <div class="color-option" data-index="1" style="background-color: #A0E7E5;"></div>
+            <div class="color-option" data-index="2" style="background-color: #B4F8C8;"></div>
+            <div class="color-option" data-index="3" style="background-color: #FFAEBC;"></div>
+            <div class="color-option" data-index="4" style="background-color: #CDB4DB;"></div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
